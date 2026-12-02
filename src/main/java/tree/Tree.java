@@ -1,7 +1,9 @@
 package tree;
 
+import java.util.ArrayDeque;
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Queue;
 import java.util.function.Function;
 
 /**
@@ -132,5 +134,43 @@ public class Tree<T> {
             mayor = Math.max(mayor, altura(hijo));
         }
         return mayor + 1;
+    }
+
+    /**
+     * Recorrido en profundidad (preorden): primero el nodo, luego cada hijo
+     * completo de izquierda a derecha. Baja por una rama antes de pasar a la siguiente.
+     */
+    public List<T> recorridoPreorden() {
+        List<T> resultado = new ArrayList<>();
+        preorden(root, resultado);
+        return resultado;
+    }
+
+    private void preorden(TreeNode<T> nodo, List<T> resultado) {
+        resultado.add(nodo.getData());
+        for (TreeNode<T> hijo : nodo.getChildren()) {
+            preorden(hijo, resultado);
+        }
+    }
+
+    /**
+     * Recorrido por niveles: usa una cola para visitar primero todos los nodos
+     * del nivel 0, luego los del nivel 1, y así sucesivamente.
+     */
+    public List<List<T>> recorridoPorNiveles() {
+        List<List<T>> niveles = new ArrayList<>();
+        Queue<TreeNode<T>> cola = new ArrayDeque<>();
+        cola.add(root);
+        while (!cola.isEmpty()) {
+            int nodosEnEsteNivel = cola.size();
+            List<T> nivelActual = new ArrayList<>();
+            for (int i = 0; i < nodosEnEsteNivel; i++) {
+                TreeNode<T> nodo = cola.poll();
+                nivelActual.add(nodo.getData());
+                cola.addAll(nodo.getChildren());
+            }
+            niveles.add(nivelActual);
+        }
+        return niveles;
     }
 }
