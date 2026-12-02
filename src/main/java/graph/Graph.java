@@ -272,4 +272,21 @@ public class Graph<T> {
         }
         return new Ruta<>(reconstruirCamino(anterior, origen, destino), distancia.get(destino));
     }
+
+    /**
+     * Componentes conexos: grupos de vértices que se pueden alcanzar entre sí.
+     * Se lanza un DFS desde cada vértice que todavía no pertenezca a un grupo.
+     */
+    public List<List<T>> componentesConexos() {
+        List<List<T>> componentes = new ArrayList<>();
+        Set<T> visitados = new HashSet<>();
+        for (T vertice : adyacencias.keySet()) {
+            if (!visitados.contains(vertice)) {
+                List<T> grupo = new ArrayList<>();
+                dfs(vertice, visitados, grupo);
+                componentes.add(grupo);
+            }
+        }
+        return componentes;
+    }
 }
