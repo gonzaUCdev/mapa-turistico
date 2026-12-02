@@ -1,6 +1,8 @@
 package service;
 
+import graph.Edge;
 import graph.Graph;
+import graph.Ruta;
 import model.ElementoTuristico;
 import model.TipoElemento;
 import tree.Tree;
@@ -107,5 +109,80 @@ public class MapaTuristico {
             throw new IllegalArgumentException("No existe ningún elemento con el código " + codigo);
         }
         return elemento;
+    }
+
+    // ---------------------- Parte relacional (grafo) ----------------------
+
+    /** Crea (o actualiza) una ruta entre dos lugares turísticos registrados en el árbol. */
+    public void crearRuta(String origen, String destino, double km) {
+        validarLugar(origen);
+        validarLugar(destino);
+        if (km <= 0) {
+            throw new IllegalArgumentException("La distancia debe ser mayor que cero");
+        }
+        rutas.agregarConexion(origen.toUpperCase(), destino.toUpperCase(), km);
+    }
+
+    public boolean cancelarRuta(String origen, String destino) {
+        validarLugar(origen);
+        validarLugar(destino);
+        return rutas.eliminarConexion(origen.toUpperCase(), destino.toUpperCase());
+    }
+
+    public List<Edge<String>> rutasDesde(String lugar) {
+        validarLugar(lugar);
+        return rutas.vecinos(lugar.toUpperCase());
+    }
+
+    public boolean existeRutaDirecta(String origen, String destino) {
+        validarLugar(origen);
+        validarLugar(destino);
+        return rutas.existeConexionDirecta(origen.toUpperCase(), destino.toUpperCase());
+    }
+
+    public int cantidadRutas(String lugar) {
+        validarLugar(lugar);
+        return rutas.grado(lugar.toUpperCase());
+    }
+
+    public List<List<String>> explorarPorCercania(String inicio) {
+        validarLugar(inicio);
+        return rutas.bfs(inicio.toUpperCase());
+    }
+
+    public List<String> explorarEnProfundidad(String inicio) {
+        validarLugar(inicio);
+        return rutas.dfs(inicio.toUpperCase());
+    }
+
+    public Ruta<String> rutaConMenosParadas(String origen, String destino) {
+        validarLugar(origen);
+        validarLugar(destino);
+        return rutas.caminoMenosConexiones(origen.toUpperCase(), destino.toUpperCase());
+    }
+
+    public Ruta<String> rutaMasCorta(String origen, String destino) {
+        validarLugar(origen);
+        validarLugar(destino);
+        return rutas.rutaMasCorta(origen.toUpperCase(), destino.toUpperCase());
+    }
+
+    /** Grupos de lugares conectados entre sí (por ejemplo, los de una isla). */
+    public List<List<String>> zonasConectadas() {
+        return rutas.componentesConexos();
+    }
+
+    public int totalLugares() { return rutas.vertices().size(); }
+
+    public int totalRutas() { return rutas.cantidadConexiones(); }
+
+    public int totalElementos() { return jerarquia.recorridoPreorden().size(); }
+
+    /** Un vértice del grafo debe ser un lugar (hoja) que exista en el árbol. */
+    private void validarLugar(String codigo) {
+        ElementoTuristico elemento = buscarObligatorio(codigo);
+        if (!elemento.esLugar()) {
+            throw new IllegalArgumentException(elemento.getNombre() + " no es un lugar turístico; las rutas son solo entre lugares");
+        }
     }
 }
