@@ -151,4 +151,27 @@ public class Graph<T> {
         }
         return niveles;
     }
+
+    /**
+     * DFS (búsqueda en profundidad) recursiva: desde cada vértice avanza al
+     * primer vecino no visitado y sigue bajando; solo cuando ya no puede
+     * avanzar regresa (la pila de llamadas hace el retroceso).
+     */
+    public List<T> dfs(T inicio) {
+        validarVertice(inicio);
+        List<T> orden = new ArrayList<>();
+        dfs(inicio, new HashSet<>(), orden);
+        return orden;
+    }
+
+    private void dfs(T actual, Set<T> visitados, List<T> orden) {
+        visitados.add(actual);
+        orden.add(actual);
+        for (Edge<T> arista : adyacencias.get(actual)) {
+            T vecino = arista.getDestination();
+            if (!visitados.contains(vecino)) {
+                dfs(vecino, visitados, orden);
+            }
+        }
+    }
 }
