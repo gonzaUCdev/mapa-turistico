@@ -1,6 +1,9 @@
 package ui;
 
+import graph.Edge;
+import graph.Ruta;
 import model.ElementoTuristico;
+import model.TipoElemento;
 import service.MapaTuristico;
 
 import java.util.List;
@@ -64,6 +67,17 @@ public class MenuMapa {
             case 5 -> consultarPropiedades();
             case 6 -> renombrar();
             case 7 -> eliminar();
+            case 8 -> registrarLugar();
+            case 9 -> crearRuta();
+            case 10 -> cancelarRuta();
+            case 11 -> verRutas();
+            case 12 -> verificarRutaDirecta();
+            case 13 -> explorarBfs();
+            case 14 -> explorarDfs();
+            case 15 -> rutaMenosParadas();
+            case 16 -> rutaMasCorta();
+            case 17 -> zonasConectadas();
+            case 18 -> informacionCompleta();
             case 0 -> { }
             default -> System.out.println("  Opción no válida.");
         }
@@ -137,5 +151,123 @@ public class MenuMapa {
             sb.append(e.getNombre());
         }
         return sb.toString();
+    }
+
+    // ------------------------------ Rutas ------------------------------
+
+    private void registrarLugar() {
+        String categoria = consola.leerTexto("Código de la categoría donde va el lugar: ");
+        ElementoTuristico padre = mapa.buscar(categoria);
+        if (padre == null || padre.getTipo() != TipoElemento.CATEGORIA) {
+            System.out.println("  ✗ " + categoria.toUpperCase() + " no es una categoría turística");
+            return;
+        }
+        String codigo = consola.leerTexto("Código del lugar: ");
+        String nombre = consola.leerTexto("Nombre del lugar: ");
+        mapa.registrar(categoria, codigo, nombre);
+        System.out.println("  ✓ Lugar agregado al árbol y a la red: " + mapa.ubicacionCompleta(codigo));
+    }
+
+    private void crearRuta() {
+        String origen = consola.leerTexto("Lugar de origen: ");
+        String destino = consola.leerTexto("Lugar de destino: ");
+        double km = consola.leerDecimal("Distancia en km: ");
+        boolean yaExistia = mapa.existeRutaDirecta(origen, destino);
+        mapa.crearRuta(origen, destino, km);
+        System.out.println("  ✓ Ruta " + (yaExistia ? "actualizada" : "creada") + ": "
+                + nombre(origen) + " ↔ " + nombre(destino) + " (" + formatoKm(km) + ")");
+    }
+
+    private void cancelarRuta() {
+        String origen = consola.leerTexto("Lugar de origen: ");
+        String destino = consola.leerTexto("Lugar de destino: ");
+        boolean cancelada = mapa.cancelarRuta(origen, destino);
+        System.out.println(cancelada ? "  ✓ Ruta cancelada" : "  ✗ No existía una ruta directa entre esos lugares");
+    }
+
+    private void verRutas() {
+        String lugar = consola.leerTexto("Código del lugar: ");
+        System.out.println("  Rutas desde " + mapa.ubicacionCompleta(lugar) + " (grado " + mapa.cantidadRutas(lugar) + "):");
+        for (Edge<String> ruta : mapa.rutasDesde(lugar)) {
+            System.out.println("   ↔ " + nombre(ruta.getDestination()) + " · " + formatoKm(ruta.getWeight()));
+        }
+    }
+
+    private void verificarRutaDirecta() {
+        String origen = consola.leerTexto("Lugar de origen: ");
+        String destino = consola.leerTexto("Lugar de destino: ");
+        System.out.println(mapa.existeRutaDirecta(origen, destino)
+                ? "  ✓ Sí hay ruta directa entre " + nombre(origen) + " y " + nombre(destino)
+                : "  ✗ No hay ruta directa entre " + nombre(origen) + " y " + nombre(destino));
+    }
+
+    private void explorarBfs() {
+        String inicio = consola.leerTexto("Lugar de inicio: ");
+        List<List<String>> niveles = mapa.explorarPorCercania(inicio);
+        for (int i = 0; i < niveles.size(); i++) {
+            System.out.println("  A " + i + " parada(s): " + nombresLugares(niveles.get(i), ", "));
+        }
+    }
+
+    private void explorarDfs() {
+        String inicio = consola.leerTexto("Lugar de inicio: ");
+        System.out.println("  " + nombresLugares(mapa.explorarEnProfundidad(inicio), " → "));
+    }
+
+    private void rutaMenosParadas() {
+        String origen = consola.leerTexto("Lugar de origen: ");
+        String destino = consola.leerTexto("Lugar de destino: ");
+        mostrarRuta(mapa.rutaConMenosParadas(origen, destino));
+    }
+
+    private void rutaMasCorta() {
+        String origen = consola.leerTexto("Lugar de origen: ");
+        String destino = consola.leerTexto("Lugar de destino: ");
+        mostrarRuta(mapa.rutaMasCorta(origen, destino));
+    }
+
+    private void zonasConectadas() {
+        List<List<String>> zonas = mapa.zonasConectadas();
+        System.out.println("  Hay " + zonas.size() + " zona(s) turística(s) conectada(s):");
+        for (int i = 0; i < zonas.size(); i++) {
+            System.out.println("   Zona " + (i + 1) + " (" + zonas.get(i).size() + " lugares): "
+                    + nombresLugares(zonas.get(i), ", "));
+        }
+    }
+
+    private void informacionCompleta() {
+        System.out.print(mapa.dibujarJerarquia());
+        System.out.println("Elementos en el árbol: " + mapa.totalElementos() + " · Altura: " + mapa.altura());
+        System.out.println("Lugares en la red: " + mapa.totalLugares() + " · Rutas: " + mapa.totalRutas());
+        zonasConectadas();
+    }
+
+    private void mostrarRuta(Ruta<String> ruta) {
+        if (!ruta.existe()) {
+            System.out.println("  ✗ No hay forma de llegar entre esos lugares");
+            return;
+        }
+        System.out.println("  " + nombresLugares(ruta.camino(), " → "));
+        System.out.println("  Paradas: " + ruta.paradas() + " · Distancia total: " + formatoKm(ruta.distanciaTotal()));
+    }
+
+    private String nombre(String codigo) {
+        ElementoTuristico e = mapa.buscar(codigo);
+        return e == null ? codigo : e.getNombre();
+    }
+
+    private String nombresLugares(List<String> codigos, String separador) {
+        StringBuilder sb = new StringBuilder();
+        for (String codigo : codigos) {
+            if (!sb.isEmpty()) {
+                sb.append(separador);
+            }
+            sb.append(nombre(codigo));
+        }
+        return sb.toString();
+    }
+
+    private String formatoKm(double km) {
+        return (km == Math.floor(km) ? String.valueOf((long) km) : String.valueOf(km)) + " km";
     }
 }
