@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1190 682" width="1190" height="682" font-family="Segoe UI, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<rect width="1190" height="682" fill="#ffffff"/>
+<text x="112.5" y="24" text-anchor="middle" font-size="13" font-weight="700" fill="#2b2d42">Nivel 0 · País</text>
+<text x="337.5" y="24" text-anchor="middle" font-size="13" font-weight="700" fill="#7b2cbf">Nivel 1 · Región</text>
+<text x="562.5" y="24" text-anchor="middle" font-size="13" font-weight="700" fill="#1d70b8">Nivel 2 · Ciudad</text>
+<text x="787.5" y="24" text-anchor="middle" font-size="13" font-weight="700" fill="#2a9d8f">Nivel 3 · Categoría</text>
+<text x="1012.5" y="24" text-anchor="middle" font-size="13" font-weight="700" fill="#e76f51">Nivel 4 · Lugar</text>
+<path d="M205,411.5 C225.0,411.5 225.0,216.0 245,216.0" fill="none" stroke="#9aa0a6" stroke-width="1.3"/>
+<path d="M205,411.5 C225.0,411.5 225.0,462.5 245,462.5" fill="none" stroke="#9aa0a6" stroke-width="1.3"/>
+<path d="M205,411.5 C225.0,411.5 225.0,607.0 245,607.0" fill="none" stroke="#9aa0a6" stroke-width="1.3"/>
+<path d="M430,216.0 C450.0,216.0 450.0,114.0 470,114.0" fill="none" stroke="#9aa0a6" stroke-width="1.3"/>
+<path d="M430,216.0 C450.0,216.0 450.0,241.5 470,241.5" fill="none" stroke="#9aa0a6" stroke-width="1.3"/>
+<path d="M430,216.0 C450.0,216.0 450.0,318.0 470,318.0" fill="none" stroke="#9aa0a6" stroke-width="1.3"/>
+<path d="M430,462.5 C450.0,462.5 450.0,411.5 470,411.5" fill="none" stroke="#9aa0a6" stroke-width="1.3"/>
+<path d="M430,462.5 C450.0,462.5 450.0,513.5 470,513.5" fill="none" stroke="#9aa0a6" stroke-width="1.3"/>
+<path d="M430,607.0 C450.0,607.0 450.0,607.0 470,607.0" fill="none" stroke="#9aa0a6" stroke-width="1.3"/>
+<path d="M655,114.0 C675.0,114.0 675.0,80.0 695,80.0" fill="none" stroke="#9aa0a6" stroke-width="1.3"/>
+<path d="M655,114.0 C675.0,114.0 675.0,148.0 695,148.0" fill="none" stroke="#9aa0a6" stroke-width="1.3"/>
+<path d="M655,241.5 C675.0,241.5 675.0,216.0 695,216.0" fill="none" stroke="#9aa0a6" stroke-width="1.3"/>
+<path d="M655,241.5 C675.0,241.5 675.0,267.0 695,267.0" fill="none" stroke="#9aa0a6" stroke-width="1.3"/>
+<path d="M655,318.0 C675.0,318.0 675.0,318.0 695,318.0" fill="none" stroke="#9aa0a6" stroke-width="1.3"/>
+<path d="M655,411.5 C675.0,411.5 675.0,386.0 695,386.0" fill="none" stroke="#9aa0a6" stroke-width="1.3"/>
+<path d="M655,411.5 C675.0,411.5 675.0,437.0 695,437.0" fill="none" stroke="#9aa0a6" stroke-width="1.3"/>
+<path d="M655,513.5 C675.0,513.5 675.0,488.0 695,488.0" fill="none" stroke="#9aa0a6" stroke-width="1.3"/>
+<path d="M655,513.5 C675.0,513.5 675.0,539.0 695,539.0" fill="none" stroke="#9aa0a6" stroke-width="1.3"/>
+<path d="M655,607.0 C675.0,607.0 675.0,607.0 695,607.0" fill="none" stroke="#9aa0a6" stroke-width="1.3"/>
+<path d="M880,80.0 C900.0,80.0 900.0,63.0 920,63.0" fill="none" stroke="#9aa0a6" stroke-width="1.3"/>
+<path d="M880,80.0 C900.0,80.0 900.0,97.0 920,97.0" fill="none" stroke="#9aa0a6" stroke-width="1.3"/>
+<path d="M880,148.0 C900.0,148.0 900.0,131.0 920,131.0" fill="none" stroke="#9aa0a6" stroke-width="1.3"/>
+<path d="M880,148.0 C900.0,148.0 900.0,165.0 920,165.0" fill="none" stroke="#9aa0a6" stroke-width="1.3"/>
+<path d="M880,216.0 C900.0,216.0 900.0,199.0 920,199.0" fill="none" stroke="#9aa0a6" stroke-width="1.3"/>
+<path d="M880,216.0 C900.0,216.0 900.0,233.0 920,233.0" fill="none" stroke="#9aa0a6" stroke-width="1.3"/>
+<path d="M880,267.0 C900.0,267.0 900.0,267.0 920,267.0" fill="none" stroke="#9aa0a6" stroke-width="1.3"/>
+<path d="M880,318.0 C900.0,318.0 900.0,301.0 920,301.0" fill="none" stroke="#9aa0a6" stroke-width="1.3"/>
+<path d="M880,318.0 C900.0,318.0 900.0,335.0 920,335.0" fill="none" stroke="#9aa0a6" stroke-width="1.3"/>
+<path d="M880,386.0 C900.0,386.0 900.0,369.0 920,369.0" fill="none" stroke="#9aa0a6" stroke-width="1.3"/>
+<path d="M880,386.0 C900.0,386.0 900.0,403.0 920,403.0" fill="none" stroke="#9aa0a6" stroke-width="1.3"/>
+<path d="M880,437.0 C900.0,437.0 900.0,437.0 920,437.0" fill="none" stroke="#9aa0a6" stroke-width="1.3"/>
+<path d="M880,488.0 C900.0,488.0 900.0,471.0 920,471.0" fill="none" stroke="#9aa0a6" stroke-width="1.3"/>
+<path d="M880,488.0 C900.0,488.0 900.0,505.0 920,505.0" fill="none" stroke="#9aa0a6" stroke-width="1.3"/>
+<path d="M880,539.0 C900.0,539.0 900.0,539.0 920,539.0" fill="none" stroke="#9aa0a6" stroke-width="1.3"/>
+<path d="M880,607.0 C900.0,607.0 900.0,573.0 920,573.0" fill="none" stroke="#9aa0a6" stroke-width="1.3"/>
+<path d="M880,607.0 C900.0,607.0 900.0,607.0 920,607.0" fill="none" stroke="#9aa0a6" stroke-width="1.3"/>
+<path d="M880,607.0 C900.0,607.0 900.0,641.0 920,641.0" fill="none" stroke="#9aa0a6" stroke-width="1.3"/>
+<rect x="920" y="50" width="250" height="26" rx="6" fill="#e76f51"/>
+<text x="1045.0" y="67.5" text-anchor="middle" font-size="11.5" fill="#fff">Ciudad Amurallada [CAM]</text>
+<rect x="920" y="84" width="250" height="26" rx="6" fill="#e76f51"/>
+<text x="1045.0" y="101.5" text-anchor="middle" font-size="11.5" fill="#fff">Castillo San Felipe [CSF]</text>
+<rect x="695" y="67.0" width="185" height="26" rx="6" fill="#2a9d8f"/>
+<text x="787.5" y="84.5" text-anchor="middle" font-size="11.5" fill="#fff">Historia</text>
+<rect x="920" y="118" width="250" height="26" rx="6" fill="#e76f51"/>
+<text x="1045.0" y="135.5" text-anchor="middle" font-size="11.5" fill="#fff">Playa Blanca [PBL]</text>
+<rect x="920" y="152" width="250" height="26" rx="6" fill="#e76f51"/>
+<text x="1045.0" y="169.5" text-anchor="middle" font-size="11.5" fill="#fff">Islas del Rosario [ROS]</text>
+<rect x="695" y="135.0" width="185" height="26" rx="6" fill="#2a9d8f"/>
+<text x="787.5" y="152.5" text-anchor="middle" font-size="11.5" fill="#fff">Playas</text>
+<rect x="470" y="101.0" width="185" height="26" rx="6" fill="#1d70b8"/>
+<text x="562.5" y="118.5" text-anchor="middle" font-size="11.5" fill="#fff">Cartagena [CTG]</text>
+<rect x="920" y="186" width="250" height="26" rx="6" fill="#e76f51"/>
+<text x="1045.0" y="203.5" text-anchor="middle" font-size="11.5" fill="#fff">Parque Tayrona [TAY]</text>
+<rect x="920" y="220" width="250" height="26" rx="6" fill="#e76f51"/>
+<text x="1045.0" y="237.5" text-anchor="middle" font-size="11.5" fill="#fff">Minca [MIN]</text>
+<rect x="695" y="203.0" width="185" height="26" rx="6" fill="#2a9d8f"/>
+<text x="787.5" y="220.5" text-anchor="middle" font-size="11.5" fill="#fff">Naturaleza</text>
+<rect x="920" y="254" width="250" height="26" rx="6" fill="#e76f51"/>
+<text x="1045.0" y="271.5" text-anchor="middle" font-size="11.5" fill="#fff">Quinta de San Pedro Alejandrino [QSP]</text>
+<rect x="695" y="254.0" width="185" height="26" rx="6" fill="#2a9d8f"/>
+<text x="787.5" y="271.5" text-anchor="middle" font-size="11.5" fill="#fff">Historia</text>
+<rect x="470" y="228.5" width="185" height="26" rx="6" fill="#1d70b8"/>
+<text x="562.5" y="246.0" text-anchor="middle" font-size="11.5" fill="#fff">Santa Marta [SMR]</text>
+<rect x="920" y="288" width="250" height="26" rx="6" fill="#e76f51"/>
+<text x="1045.0" y="305.5" text-anchor="middle" font-size="11.5" fill="#fff">Museo del Caribe [MDC]</text>
+<rect x="920" y="322" width="250" height="26" rx="6" fill="#e76f51"/>
+<text x="1045.0" y="339.5" text-anchor="middle" font-size="11.5" fill="#fff">Gran Malecón [MAL]</text>
+<rect x="695" y="305.0" width="185" height="26" rx="6" fill="#2a9d8f"/>
+<text x="787.5" y="322.5" text-anchor="middle" font-size="11.5" fill="#fff">Cultura</text>
+<rect x="470" y="305.0" width="185" height="26" rx="6" fill="#1d70b8"/>
+<text x="562.5" y="322.5" text-anchor="middle" font-size="11.5" fill="#fff">Barranquilla [BAQ]</text>
+<rect x="245" y="203.0" width="185" height="26" rx="6" fill="#7b2cbf"/>
+<text x="337.5" y="220.5" text-anchor="middle" font-size="11.5" fill="#fff">Región Caribe [CAR]</text>
+<rect x="920" y="356" width="250" height="26" rx="6" fill="#e76f51"/>
+<text x="1045.0" y="373.5" text-anchor="middle" font-size="11.5" fill="#fff">Museo del Oro [MOR]</text>
+<rect x="920" y="390" width="250" height="26" rx="6" fill="#e76f51"/>
+<text x="1045.0" y="407.5" text-anchor="middle" font-size="11.5" fill="#fff">Museo Botero [BOT]</text>
+<rect x="695" y="373.0" width="185" height="26" rx="6" fill="#2a9d8f"/>
+<text x="787.5" y="390.5" text-anchor="middle" font-size="11.5" fill="#fff">Museos</text>
+<rect x="920" y="424" width="250" height="26" rx="6" fill="#e76f51"/>
+<text x="1045.0" y="441.5" text-anchor="middle" font-size="11.5" fill="#fff">Cerro de Monserrate [MON]</text>
+<rect x="695" y="424.0" width="185" height="26" rx="6" fill="#2a9d8f"/>
+<text x="787.5" y="441.5" text-anchor="middle" font-size="11.5" fill="#fff">Naturaleza</text>
+<rect x="470" y="398.5" width="185" height="26" rx="6" fill="#1d70b8"/>
+<text x="562.5" y="416.0" text-anchor="middle" font-size="11.5" fill="#fff">Bogotá [BOG]</text>
+<rect x="920" y="458" width="250" height="26" rx="6" fill="#e76f51"/>
+<text x="1045.0" y="475.5" text-anchor="middle" font-size="11.5" fill="#fff">Plaza Botero [PBO]</text>
+<rect x="920" y="492" width="250" height="26" rx="6" fill="#e76f51"/>
+<text x="1045.0" y="509.5" text-anchor="middle" font-size="11.5" fill="#fff">Comuna 13 [C13]</text>
+<rect x="695" y="475.0" width="185" height="26" rx="6" fill="#2a9d8f"/>
+<text x="787.5" y="492.5" text-anchor="middle" font-size="11.5" fill="#fff">Cultura</text>
+<rect x="920" y="526" width="250" height="26" rx="6" fill="#e76f51"/>
+<text x="1045.0" y="543.5" text-anchor="middle" font-size="11.5" fill="#fff">Peñol de Guatapé [GUA]</text>
+<rect x="695" y="526.0" width="185" height="26" rx="6" fill="#2a9d8f"/>
+<text x="787.5" y="543.5" text-anchor="middle" font-size="11.5" fill="#fff">Naturaleza</text>
+<rect x="470" y="500.5" width="185" height="26" rx="6" fill="#1d70b8"/>
+<text x="562.5" y="518.0" text-anchor="middle" font-size="11.5" fill="#fff">Medellín [MDE]</text>
+<rect x="245" y="449.5" width="185" height="26" rx="6" fill="#7b2cbf"/>
+<text x="337.5" y="467.0" text-anchor="middle" font-size="11.5" fill="#fff">Región Andina [AND]</text>
+<rect x="920" y="560" width="250" height="26" rx="6" fill="#e76f51"/>
+<text x="1045.0" y="577.5" text-anchor="middle" font-size="11.5" fill="#fff">Johnny Cay [JCY]</text>
+<rect x="920" y="594" width="250" height="26" rx="6" fill="#e76f51"/>
+<text x="1045.0" y="611.5" text-anchor="middle" font-size="11.5" fill="#fff">Playa Spratt Bight [SPB]</text>
+<rect x="920" y="628" width="250" height="26" rx="6" fill="#e76f51"/>
+<text x="1045.0" y="645.5" text-anchor="middle" font-size="11.5" fill="#fff">El Acuario [ACU]</text>
+<rect x="695" y="594.0" width="185" height="26" rx="6" fill="#2a9d8f"/>
+<text x="787.5" y="611.5" text-anchor="middle" font-size="11.5" fill="#fff">Playas</text>
+<rect x="470" y="594.0" width="185" height="26" rx="6" fill="#1d70b8"/>
+<text x="562.5" y="611.5" text-anchor="middle" font-size="11.5" fill="#fff">San Andrés [ADZ]</text>
+<rect x="245" y="594.0" width="185" height="26" rx="6" fill="#7b2cbf"/>
+<text x="337.5" y="611.5" text-anchor="middle" font-size="11.5" fill="#fff">Región Insular [INS]</text>
+<rect x="20" y="398.5" width="185" height="26" rx="6" fill="#2b2d42"/>
+<text x="112.5" y="416.0" text-anchor="middle" font-size="11.5" fill="#fff">Colombia [COL]</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpmMTdjZGJlMC1lMGE3LTRjOGUtODY3My0yODBiMDExY2E0ZDAAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaEjvlF0+62BBmpSitILx2IMAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo5MmJlMmIwMC0xNjk3LTQxZTMtODU0NS1hYWNkZDVhMzMwNGJscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoSbQuatFlWmlAxr/wa/0AGgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggP+IM/AG4FfWW57hsdieCKUAaPOq4oeeKMWKkpSx9tIGkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaJlEWwdTbKBiNlivVh+6IzoAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIGGDmODua+kezUIT7+HM5Uq923Pmq77Pj5kAF67ue9kKZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSwGZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmYxN2NkYmUwLWUwYTctNGM4ZS04NjczLTI4MGIwMTFjYTRkMC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjYzMDI5ZWEyLWMxYzYtNDlkMy1hYWZlLTEyNmIxOWFmNGI0MHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCA/4gz8AbgV9ZbnuGx2J4IpQBo86rih54oxYqSlLH20gaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggpnQvQBmG0/ERAxNsCi2j1P1QGwRId+8P8d2R4RsuVjKiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg162ZUzwXSrmn5WeRV+WoMcLnqjkdEHUf7tiCTlK3pSd0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQDiJBlLIxptV/Mtr/WPwBizDOb1w/91wCmS1iaWhf5hjUnUwv0O++I5xhZDsOSipSlcnYSqspBzk7bBlbg7H6/A=</c2pa:manifest></metadata></svg>

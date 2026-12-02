@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 780" width="1160" height="780" font-family="Segoe UI, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<rect width="1160" height="780" fill="#ffffff"/>
+<rect x="900" y="250" width="240" height="300" rx="14" fill="#fff6ec" stroke="#f4a261" stroke-dasharray="6 5"/>
+<text x="1020" y="278" text-anchor="middle" font-size="13" fill="#b86b25" font-weight="700">Región Insular</text>
+<line x1="250" y1="230" x2="110" y2="160" stroke="#8d99ae" stroke-width="2"/>
+<rect x="161.6" y="186.0" width="36.8" height="17" rx="4" fill="#fff" stroke="#dfe3e8"/>
+<text x="180.0" y="199.0" text-anchor="middle" font-size="11" fill="#333">2 km</text>
+<line x1="250" y1="230" x2="110" y2="320" stroke="#8d99ae" stroke-width="2"/>
+<rect x="158.0" y="266.0" width="44.0" height="17" rx="4" fill="#fff" stroke="#dfe3e8"/>
+<text x="180.0" y="279.0" text-anchor="middle" font-size="11" fill="#333">45 km</text>
+<line x1="250" y1="230" x2="220" y2="390" stroke="#8d99ae" stroke-width="2"/>
+<rect x="213.0" y="301.0" width="44.0" height="17" rx="4" fill="#fff" stroke="#dfe3e8"/>
+<text x="235.0" y="314.0" text-anchor="middle" font-size="11" fill="#333">40 km</text>
+<line x1="110" y1="320" x2="220" y2="390" stroke="#8d99ae" stroke-width="2"/>
+<rect x="143.0" y="346.0" width="44.0" height="17" rx="4" fill="#fff" stroke="#dfe3e8"/>
+<text x="165.0" y="359.0" text-anchor="middle" font-size="11" fill="#333">20 km</text>
+<line x1="250" y1="230" x2="400" y2="110" stroke="#8d99ae" stroke-width="2"/>
+<rect x="299.4" y="161.0" width="51.2" height="17" rx="4" fill="#fff" stroke="#dfe3e8"/>
+<text x="325.0" y="174.0" text-anchor="middle" font-size="11" fill="#333">120 km</text>
+<line x1="110" y1="160" x2="480" y2="230" stroke="#8d99ae" stroke-width="2"/>
+<rect x="269.4" y="186.0" width="51.2" height="17" rx="4" fill="#fff" stroke="#dfe3e8"/>
+<text x="295.0" y="199.0" text-anchor="middle" font-size="11" fill="#333">118 km</text>
+<line x1="400" y1="110" x2="480" y2="230" stroke="#8d99ae" stroke-width="2"/>
+<rect x="421.6" y="161.0" width="36.8" height="17" rx="4" fill="#fff" stroke="#dfe3e8"/>
+<text x="440.0" y="174.0" text-anchor="middle" font-size="11" fill="#333">3 km</text>
+<line x1="480" y1="230" x2="650" y2="170" stroke="#8d99ae" stroke-width="2"/>
+<rect x="539.4" y="191.0" width="51.2" height="17" rx="4" fill="#fff" stroke="#dfe3e8"/>
+<text x="565.0" y="204.0" text-anchor="middle" font-size="11" fill="#333">100 km</text>
+<line x1="650" y1="170" x2="820" y2="90" stroke="#8d99ae" stroke-width="2"/>
+<rect x="713.0" y="121.0" width="44.0" height="17" rx="4" fill="#fff" stroke="#dfe3e8"/>
+<text x="735.0" y="134.0" text-anchor="middle" font-size="11" fill="#333">35 km</text>
+<line x1="650" y1="170" x2="830" y2="250" stroke="#8d99ae" stroke-width="2"/>
+<rect x="718.0" y="201.0" width="44.0" height="17" rx="4" fill="#fff" stroke="#dfe3e8"/>
+<text x="740.0" y="214.0" text-anchor="middle" font-size="11" fill="#333">20 km</text>
+<line x1="830" y1="250" x2="820" y2="90" stroke="#8d99ae" stroke-width="2"/>
+<rect x="803.0" y="161.0" width="44.0" height="17" rx="4" fill="#fff" stroke="#dfe3e8"/>
+<text x="825.0" y="174.0" text-anchor="middle" font-size="11" fill="#333">40 km</text>
+<line x1="250" y1="230" x2="330" y2="560" stroke="#8d99ae" stroke-width="2"/>
+<rect x="264.4" y="386.0" width="51.2" height="17" rx="4" fill="#fff" stroke="#dfe3e8"/>
+<text x="290.0" y="399.0" text-anchor="middle" font-size="11" fill="#333">610 km</text>
+<line x1="480" y1="230" x2="330" y2="560" stroke="#8d99ae" stroke-width="2"/>
+<rect x="379.4" y="386.0" width="51.2" height="17" rx="4" fill="#fff" stroke="#dfe3e8"/>
+<text x="405.0" y="399.0" text-anchor="middle" font-size="11" fill="#333">760 km</text>
+<line x1="650" y1="170" x2="640" y2="560" stroke="#8d99ae" stroke-width="2"/>
+<rect x="619.4" y="356.0" width="51.2" height="17" rx="4" fill="#fff" stroke="#dfe3e8"/>
+<text x="645.0" y="369.0" text-anchor="middle" font-size="11" fill="#333">950 km</text>
+<line x1="330" y1="560" x2="640" y2="560" stroke="#8d99ae" stroke-width="2"/>
+<rect x="459.4" y="551.0" width="51.2" height="17" rx="4" fill="#fff" stroke="#dfe3e8"/>
+<text x="485.0" y="564.0" text-anchor="middle" font-size="11" fill="#333">415 km</text>
+<line x1="330" y1="560" x2="170" y2="600" stroke="#8d99ae" stroke-width="2"/>
+<rect x="231.6" y="571.0" width="36.8" height="17" rx="4" fill="#fff" stroke="#dfe3e8"/>
+<text x="250.0" y="584.0" text-anchor="middle" font-size="11" fill="#333">5 km</text>
+<line x1="330" y1="560" x2="330" y2="700" stroke="#8d99ae" stroke-width="2"/>
+<rect x="308.0" y="621.0" width="44.0" height="17" rx="4" fill="#fff" stroke="#dfe3e8"/>
+<text x="330.0" y="634.0" text-anchor="middle" font-size="11" fill="#333">80 km</text>
+<line x1="170" y1="600" x2="330" y2="700" stroke="#8d99ae" stroke-width="2"/>
+<rect x="228.0" y="641.0" width="44.0" height="17" rx="4" fill="#fff" stroke="#dfe3e8"/>
+<text x="250.0" y="654.0" text-anchor="middle" font-size="11" fill="#333">85 km</text>
+<line x1="640" y1="560" x2="820" y2="520" stroke="#8d99ae" stroke-width="2"/>
+<rect x="711.6" y="531.0" width="36.8" height="17" rx="4" fill="#fff" stroke="#dfe3e8"/>
+<text x="730.0" y="544.0" text-anchor="middle" font-size="11" fill="#333">1 km</text>
+<line x1="640" y1="560" x2="760" y2="680" stroke="#8d99ae" stroke-width="2"/>
+<rect x="681.6" y="611.0" width="36.8" height="17" rx="4" fill="#fff" stroke="#dfe3e8"/>
+<text x="700.0" y="624.0" text-anchor="middle" font-size="11" fill="#333">3 km</text>
+<line x1="820" y1="520" x2="760" y2="680" stroke="#8d99ae" stroke-width="2"/>
+<rect x="771.6" y="591.0" width="36.8" height="17" rx="4" fill="#fff" stroke="#dfe3e8"/>
+<text x="790.0" y="604.0" text-anchor="middle" font-size="11" fill="#333">2 km</text>
+<line x1="990" y1="330" x2="1080" y2="430" stroke="#8d99ae" stroke-width="2"/>
+<rect x="1016.6" y="371.0" width="36.8" height="17" rx="4" fill="#fff" stroke="#dfe3e8"/>
+<text x="1035.0" y="384.0" text-anchor="middle" font-size="11" fill="#333">2 km</text>
+<line x1="1080" y1="430" x2="960" y2="470" stroke="#8d99ae" stroke-width="2"/>
+<rect x="1001.6" y="441.0" width="36.8" height="17" rx="4" fill="#fff" stroke="#dfe3e8"/>
+<text x="1020.0" y="454.0" text-anchor="middle" font-size="11" fill="#333">8 km</text>
+<line x1="990" y1="330" x2="960" y2="470" stroke="#8d99ae" stroke-width="2"/>
+<rect x="956.6" y="391.0" width="36.8" height="17" rx="4" fill="#fff" stroke="#dfe3e8"/>
+<text x="975.0" y="404.0" text-anchor="middle" font-size="11" fill="#333">6 km</text>
+<circle cx="250" cy="230" r="24" fill="#1d70b8"/>
+<text x="250" y="235" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">CAM</text>
+<text x="220" y="235" text-anchor="end" font-size="11.5" fill="#222">Ciudad Amurallada</text>
+<circle cx="110" cy="160" r="24" fill="#1d70b8"/>
+<text x="110" y="165" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">CSF</text>
+<text x="110" y="128" text-anchor="middle" font-size="11.5" fill="#222">Castillo San Felipe</text>
+<circle cx="110" cy="320" r="24" fill="#1d70b8"/>
+<text x="110" y="325" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">PBL</text>
+<text x="110" y="360" text-anchor="middle" font-size="11.5" fill="#222">Playa Blanca</text>
+<circle cx="220" cy="390" r="24" fill="#1d70b8"/>
+<text x="220" y="395" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">ROS</text>
+<text x="220" y="430" text-anchor="middle" font-size="11.5" fill="#222">Islas del Rosario</text>
+<circle cx="400" cy="110" r="24" fill="#7b2cbf"/>
+<text x="400" y="115" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">MDC</text>
+<text x="400" y="78" text-anchor="middle" font-size="11.5" fill="#222">Museo del Caribe</text>
+<circle cx="480" cy="230" r="24" fill="#7b2cbf"/>
+<text x="480" y="235" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">MAL</text>
+<text x="480" y="198" text-anchor="middle" font-size="11.5" fill="#222">Gran Malecón</text>
+<circle cx="650" cy="170" r="24" fill="#2a9d8f"/>
+<text x="650" y="175" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">QSP</text>
+<text x="642" y="140" text-anchor="end" font-size="11.5" fill="#222">Quinta de San Pedro Alejandrino</text>
+<circle cx="820" cy="90" r="24" fill="#2a9d8f"/>
+<text x="820" y="95" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">TAY</text>
+<text x="820" y="58" text-anchor="middle" font-size="11.5" fill="#222">Parque Tayrona</text>
+<circle cx="830" cy="250" r="24" fill="#2a9d8f"/>
+<text x="830" y="255" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">MIN</text>
+<text x="830" y="290" text-anchor="middle" font-size="11.5" fill="#222">Minca</text>
+<circle cx="330" cy="560" r="24" fill="#e76f51"/>
+<text x="330" y="565" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">PBO</text>
+<text x="330" y="600" text-anchor="middle" font-size="11.5" fill="#222">Plaza Botero</text>
+<circle cx="170" cy="600" r="24" fill="#e76f51"/>
+<text x="170" y="605" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">C13</text>
+<text x="170" y="640" text-anchor="middle" font-size="11.5" fill="#222">Comuna 13</text>
+<circle cx="330" cy="700" r="24" fill="#e76f51"/>
+<text x="330" y="705" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">GUA</text>
+<text x="330" y="740" text-anchor="middle" font-size="11.5" fill="#222">Peñol de Guatapé</text>
+<circle cx="640" cy="560" r="24" fill="#b5179e"/>
+<text x="640" y="565" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">MOR</text>
+<text x="640" y="600" text-anchor="middle" font-size="11.5" fill="#222">Museo del Oro</text>
+<circle cx="820" cy="520" r="24" fill="#b5179e"/>
+<text x="820" y="525" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">BOT</text>
+<text x="820" y="560" text-anchor="middle" font-size="11.5" fill="#222">Museo Botero</text>
+<circle cx="760" cy="680" r="24" fill="#b5179e"/>
+<text x="760" y="685" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">MON</text>
+<text x="760" y="720" text-anchor="middle" font-size="11.5" fill="#222">Cerro de Monserrate</text>
+<circle cx="990" cy="330" r="24" fill="#f4a261"/>
+<text x="990" y="335" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">JCY</text>
+<text x="990" y="370" text-anchor="middle" font-size="11.5" fill="#222">Johnny Cay</text>
+<circle cx="1080" cy="430" r="24" fill="#f4a261"/>
+<text x="1080" y="435" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">SPB</text>
+<text x="1080" y="470" text-anchor="middle" font-size="11.5" fill="#222">Playa Spratt Bight</text>
+<circle cx="960" cy="470" r="24" fill="#f4a261"/>
+<text x="960" y="475" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">ACU</text>
+<text x="960" y="510" text-anchor="middle" font-size="11.5" fill="#222">El Acuario</text>
+<circle cx="930" cy="600" r="8" fill="#1d70b8"/><text x="946" y="605" font-size="13" fill="#222">Cartagena</text>
+<circle cx="930" cy="624" r="8" fill="#7b2cbf"/><text x="946" y="629" font-size="13" fill="#222">Barranquilla</text>
+<circle cx="930" cy="648" r="8" fill="#2a9d8f"/><text x="946" y="653" font-size="13" fill="#222">Santa Marta</text>
+<circle cx="930" cy="672" r="8" fill="#e76f51"/><text x="946" y="677" font-size="13" fill="#222">Medellín</text>
+<circle cx="930" cy="696" r="8" fill="#b5179e"/><text x="946" y="701" font-size="13" fill="#222">Bogotá</text>
+<circle cx="930" cy="720" r="8" fill="#f4a261"/><text x="946" y="725" font-size="13" fill="#222">San Andrés (zona aislada)</text>
+<text x="30" y="760" font-size="13" fill="#555">Grafo no dirigido y ponderado · 18 lugares (vértices) · 24 rutas (aristas) · peso = distancia en km</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo1YTM5MmRjYy1kOGRhLTQxYzgtYTMwZC0xZDRmN2Y1ZWQwMDAAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaIs+2jLITYBilk/5KEiY984AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpmM2M5YmFlNy02NTM1LTRkZjktYTJiMS02N2I1MDM0MzllMTFscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoQ0PTycII2CoFtxYixBRjyAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggWlxaNjmQ6RVeOsEBFgGXSSw5RjTLVi17R6ABkEnyxamkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaOwkrVBFyAoUBcVLBzkuzicAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIFlM5RP3e9quBFq4N/q9YkNJzX3z5JkfDEe0cucH9tNGZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GS4kZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjVhMzkyZGNjLWQ4ZGEtNDFjOC1hMzBkLTFkNGY3ZjVlZDAwMC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmU4NjJlOTg0LTQyYTgtNGU4Ni1hZmU5LTAwNzM3NzA3MjIzZHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBaXFo2OZDpFV46wQEWAZdJLDlGNMtWLXtHoAGQSfLFqaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggrjTzoZYO5VWE53xwvWdZ/IqflyzSySoX+n39J7663GCiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggXaOO9XnMkz7i4dN008hWVSw+biX+6mJqUl4LnIY0v4l0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQLBTwIFKi+xktkAI21O3V3mq1thzdmMQFob9/PS69bFhtT68gDJAyXdvJfwl1arbFRA645RybZIlOE9uk01lbhc=</c2pa:manifest></metadata></svg>
