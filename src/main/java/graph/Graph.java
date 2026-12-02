@@ -1,9 +1,12 @@
 package graph;
 
+import java.util.ArrayDeque;
 import java.util.ArrayList;
+import java.util.HashSet;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
+import java.util.Queue;
 import java.util.Set;
 
 /**
@@ -116,5 +119,36 @@ public class Graph<T> {
         if (!adyacencias.containsKey(vertice)) {
             throw new IllegalArgumentException("No existe el vértice " + vertice);
         }
+    }
+
+    /**
+     * BFS (búsqueda en anchura): usa una cola. Primero visita el inicio (nivel 0),
+     * luego todos sus vecinos (nivel 1), luego los vecinos de esos vecinos (nivel 2)...
+     * Devuelve los vértices agrupados por nivel de distancia en saltos.
+     */
+    public List<List<T>> bfs(T inicio) {
+        validarVertice(inicio);
+        List<List<T>> niveles = new ArrayList<>();
+        Set<T> visitados = new HashSet<>();
+        Queue<T> cola = new ArrayDeque<>();
+        visitados.add(inicio);
+        cola.add(inicio);
+
+        while (!cola.isEmpty()) {
+            int tamanoNivel = cola.size();
+            List<T> nivelActual = new ArrayList<>();
+            for (int i = 0; i < tamanoNivel; i++) {
+                T actual = cola.poll();
+                nivelActual.add(actual);
+                for (Edge<T> arista : adyacencias.get(actual)) {
+                    T vecino = arista.getDestination();
+                    if (visitados.add(vecino)) {   // add devuelve false si ya estaba
+                        cola.add(vecino);
+                    }
+                }
+            }
+            niveles.add(nivelActual);
+        }
+        return niveles;
     }
 }
