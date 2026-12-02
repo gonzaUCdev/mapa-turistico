@@ -2,8 +2,10 @@ package graph;
 
 import java.util.ArrayDeque;
 import java.util.ArrayList;
+import java.util.HashMap;
 import java.util.HashSet;
 import java.util.LinkedHashMap;
+import java.util.LinkedList;
 import java.util.List;
 import java.util.Map;
 import java.util.Queue;
@@ -173,5 +175,59 @@ public class Graph<T> {
                 dfs(vecino, visitados, orden);
             }
         }
+    }
+
+    /**
+     * Camino con menos conexiones: es un BFS que además recuerda desde qué
+     * vértice llegó a cada uno (mapa "anterior"). Como BFS avanza por niveles,
+     * la primera vez que toca el destino lo hace con la menor cantidad de saltos.
+     */
+    public Ruta<T> caminoMenosConexiones(T origen, T destino) {
+        validarVertice(origen);
+        validarVertice(destino);
+        Map<T, T> anterior = new HashMap<>();
+        Set<T> visitados = new HashSet<>();
+        Queue<T> cola = new ArrayDeque<>();
+        visitados.add(origen);
+        cola.add(origen);
+
+        while (!cola.isEmpty()) {
+            T actual = cola.poll();
+            if (actual.equals(destino)) {
+                break;
+            }
+            for (Edge<T> arista : adyacencias.get(actual)) {
+                T vecino = arista.getDestination();
+                if (visitados.add(vecino)) {
+                    anterior.put(vecino, actual);
+                    cola.add(vecino);
+                }
+            }
+        }
+        if (!visitados.contains(destino)) {
+            return new Ruta<>(List.of(), 0);
+        }
+        List<T> camino = reconstruirCamino(anterior, origen, destino);
+        return new Ruta<>(camino, distanciaDe(camino));
+    }
+
+    /** Recorre el mapa "anterior" desde el destino hacia atrás y luego lo invierte. */
+    private List<T> reconstruirCamino(Map<T, T> anterior, T origen, T destino) {
+        LinkedList<T> camino = new LinkedList<>();
+        for (T paso = destino; paso != null; paso = anterior.get(paso)) {
+            camino.addFirst(paso);
+            if (paso.equals(origen)) {
+                break;
+            }
+        }
+        return camino;
+    }
+
+    private double distanciaDe(List<T> camino) {
+        double total = 0;
+        for (int i = 0; i < camino.size() - 1; i++) {
+            total += buscarArista(camino.get(i), camino.get(i + 1)).getWeight();
+        }
+        return total;
     }
 }
