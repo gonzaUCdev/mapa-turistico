@@ -1,7 +1,7 @@
 package service;
 
 /**
- * Carga los datos de prueba: 39 elementos en el árbol (5 niveles)
+ * Carga los datos de prueba: 38 elementos en el árbol (5 niveles, altura 4)
  * y 18 lugares con 24 rutas en el grafo.
  */
 public final class DatosIniciales {
@@ -74,8 +74,8 @@ public final class DatosIniciales {
         m.crearRuta("QSP", "MIN", 20);
         m.crearRuta("MIN", "TAY", 40);
         // Caribe - Andina
-        m.crearRuta("CAM", "PBO", 640);
-        m.crearRuta("MAL", "PBO", 700);
+        m.crearRuta("CAM", "PBO", 610);
+        m.crearRuta("MAL", "PBO", 760);
         m.crearRuta("QSP", "MOR", 950);
         m.crearRuta("PBO", "MOR", 415);
         // Medellín
