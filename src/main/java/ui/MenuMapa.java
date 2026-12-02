@@ -88,7 +88,7 @@ public class MenuMapa {
         String codigo = consola.leerTexto("Código del nuevo elemento: ");
         String nombre = consola.leerTexto("Nombre: ");
         ElementoTuristico nuevo = mapa.registrar(padre, codigo, nombre);
-        System.out.println("  ✓ " + nuevo.getTipo() + " registrado: " + nuevo
+        System.out.println("  ✓ Registrado como " + nuevo.getTipo() + ": " + nuevo
                 + " (nivel " + mapa.nivel(nuevo.getCodigo()) + ")");
     }
 
