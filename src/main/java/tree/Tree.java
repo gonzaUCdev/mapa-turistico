@@ -1,5 +1,7 @@
 package tree;
 
+import java.util.ArrayList;
+import java.util.List;
 import java.util.function.Function;
 
 /**
@@ -85,5 +87,50 @@ public class Tree<T> {
             }
         }
         return null;
+    }
+
+    /** Hijos directos del nodo indicado. */
+    public List<T> hijos(String id) {
+        List<T> resultado = new ArrayList<>();
+        for (TreeNode<T> hijo : buscarObligatorio(id).getChildren()) {
+            resultado.add(hijo.getData());
+        }
+        return resultado;
+    }
+
+    /** Padre directo del nodo (null si es la raíz). */
+    public T padre(String id) {
+        TreeNode<T> padre = buscarObligatorio(id).getParent();
+        return padre == null ? null : padre.getData();
+    }
+
+    /** Nivel = cantidad de saltos desde el nodo hasta la raíz (la raíz es nivel 0). */
+    public int nivel(String id) {
+        int nivel = 0;
+        TreeNode<T> actual = buscarObligatorio(id);
+        while (actual.getParent() != null) {
+            actual = actual.getParent();
+            nivel++;
+        }
+        return nivel;
+    }
+
+    /** Altura del árbol completo. */
+    public int altura() {
+        return altura(root);
+    }
+
+    /** Altura del subárbol que empieza en el nodo indicado. */
+    public int altura(String id) {
+        return altura(buscarObligatorio(id));
+    }
+
+    /** Una hoja tiene altura 0; un nodo vale 1 + la mayor altura de sus hijos. */
+    private int altura(TreeNode<T> nodo) {
+        int mayor = -1;
+        for (TreeNode<T> hijo : nodo.getChildren()) {
+            mayor = Math.max(mayor, altura(hijo));
+        }
+        return mayor + 1;
     }
 }
