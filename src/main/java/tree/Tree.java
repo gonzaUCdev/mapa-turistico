@@ -32,6 +32,43 @@ public class Tree<T> {
         return nuevo;
     }
 
+    /**
+     * Reemplaza el dato de un nodo sin tocar sus enlaces (padre e hijos).
+     * El nuevo dato debe conservar el mismo identificador.
+     */
+    public void modificar(String id, T nuevoDato) {
+        TreeNode<T> nodo = buscarObligatorio(id);
+        if (!identificador.apply(nuevoDato).equalsIgnoreCase(id)) {
+            throw new IllegalArgumentException("El identificador no se puede cambiar");
+        }
+        nodo.setData(nuevoDato);
+    }
+
+    /**
+     * Política de eliminación: solo se eliminan nodos sin descendientes.
+     * Si el nodo tiene hijos, primero hay que eliminar esos hijos.
+     */
+    public T eliminar(String id) {
+        TreeNode<T> nodo = buscarObligatorio(id);
+        if (nodo.isRoot()) {
+            throw new IllegalStateException("No se puede eliminar la raíz");
+        }
+        if (!nodo.isLeaf()) {
+            throw new IllegalStateException(id + " tiene " + nodo.getChildren().size()
+                    + " elemento(s) dependiente(s); elimínelos primero");
+        }
+        nodo.getParent().removeChild(nodo);
+        return nodo.getData();
+    }
+
+    private TreeNode<T> buscarObligatorio(String id) {
+        TreeNode<T> nodo = buscar(id);
+        if (nodo == null) {
+            throw new IllegalArgumentException("No existe el elemento " + id);
+        }
+        return nodo;
+    }
+
     /** Busca un nodo por su identificador recorriendo el árbol en profundidad. */
     public TreeNode<T> buscar(String id) {
         return buscar(root, id);
