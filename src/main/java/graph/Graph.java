@@ -45,4 +45,76 @@ public class Graph<T> {
     public Set<T> vertices() {
         return adyacencias.keySet();
     }
+
+    /**
+     * Crea la conexión en ambos sentidos porque el grafo es no dirigido.
+     * Si la conexión ya existía, solo se actualiza su distancia.
+     */
+    public void agregarConexion(T origen, T destino, double peso) {
+        validarVertice(origen);
+        validarVertice(destino);
+        if (origen.equals(destino)) {
+            throw new IllegalArgumentException("Un vértice no se conecta consigo mismo");
+        }
+        guardarArista(origen, destino, peso);
+        guardarArista(destino, origen, peso);
+    }
+
+    private void guardarArista(T desde, T hacia, double peso) {
+        Edge<T> existente = buscarArista(desde, hacia);
+        if (existente != null) {
+            existente.setWeight(peso);
+        } else {
+            adyacencias.get(desde).add(new Edge<>(hacia, peso));
+        }
+    }
+
+    /** Elimina la conexión en ambos sentidos. */
+    public boolean eliminarConexion(T origen, T destino) {
+        validarVertice(origen);
+        validarVertice(destino);
+        boolean ida = adyacencias.get(origen).removeIf(e -> e.getDestination().equals(destino));
+        boolean vuelta = adyacencias.get(destino).removeIf(e -> e.getDestination().equals(origen));
+        return ida && vuelta;
+    }
+
+    /** Vecinos directos de un vértice con el peso de cada conexión. */
+    public List<Edge<T>> vecinos(T vertice) {
+        validarVertice(vertice);
+        return adyacencias.get(vertice);
+    }
+
+    public boolean existeConexionDirecta(T origen, T destino) {
+        validarVertice(origen);
+        validarVertice(destino);
+        return buscarArista(origen, destino) != null;
+    }
+
+    /** En un grafo no dirigido el grado es la cantidad de conexiones del vértice. */
+    public int grado(T vertice) {
+        return vecinos(vertice).size();
+    }
+
+    public int cantidadConexiones() {
+        int total = 0;
+        for (List<Edge<T>> aristas : adyacencias.values()) {
+            total += aristas.size();
+        }
+        return total / 2; // cada conexión está guardada dos veces
+    }
+
+    private Edge<T> buscarArista(T desde, T hacia) {
+        for (Edge<T> arista : adyacencias.get(desde)) {
+            if (arista.getDestination().equals(hacia)) {
+                return arista;
+            }
+        }
+        return null;
+    }
+
+    private void validarVertice(T vertice) {
+        if (!adyacencias.containsKey(vertice)) {
+            throw new IllegalArgumentException("No existe el vértice " + vertice);
+        }
+    }
 }
