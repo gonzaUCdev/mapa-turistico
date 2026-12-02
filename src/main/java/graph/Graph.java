@@ -2,12 +2,14 @@ package graph;
 
 import java.util.ArrayDeque;
 import java.util.ArrayList;
+import java.util.Comparator;
 import java.util.HashMap;
 import java.util.HashSet;
 import java.util.LinkedHashMap;
 import java.util.LinkedList;
 import java.util.List;
 import java.util.Map;
+import java.util.PriorityQueue;
 import java.util.Queue;
 import java.util.Set;
 
@@ -229,5 +231,45 @@ public class Graph<T> {
             total += buscarArista(camino.get(i), camino.get(i + 1)).getWeight();
         }
         return total;
+    }
+
+    /**
+     * Dijkstra: ruta de menor distancia total en kilómetros.
+     * La cola de prioridad entrega siempre el vértice con la menor distancia
+     * acumulada conocida; desde él se intenta mejorar (relajar) a sus vecinos.
+     */
+    public Ruta<T> rutaMasCorta(T origen, T destino) {
+        validarVertice(origen);
+        validarVertice(destino);
+        Map<T, Double> distancia = new HashMap<>();
+        Map<T, T> anterior = new HashMap<>();
+        Set<T> cerrados = new HashSet<>();
+        PriorityQueue<T> cola = new PriorityQueue<>(
+                Comparator.comparingDouble(v -> distancia.getOrDefault(v, Double.MAX_VALUE)));
+        distancia.put(origen, 0.0);
+        cola.add(origen);
+
+        while (!cola.isEmpty()) {
+            T actual = cola.poll();
+            if (!cerrados.add(actual)) {
+                continue;               // ya se procesó con una distancia menor
+            }
+            if (actual.equals(destino)) {
+                break;
+            }
+            for (Edge<T> arista : adyacencias.get(actual)) {
+                T vecino = arista.getDestination();
+                double nueva = distancia.get(actual) + arista.getWeight();
+                if (nueva < distancia.getOrDefault(vecino, Double.MAX_VALUE)) {
+                    distancia.put(vecino, nueva);
+                    anterior.put(vecino, actual);
+                    cola.add(vecino);
+                }
+            }
+        }
+        if (!distancia.containsKey(destino)) {
+            return new Ruta<>(List.of(), 0);
+        }
+        return new Ruta<>(reconstruirCamino(anterior, origen, destino), distancia.get(destino));
     }
 }
